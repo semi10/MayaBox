@@ -1,0 +1,10 @@
+{
+  "enabledMcpjsonServers": [
+    "zephyr-docs"
+  ],
+  "permissions": {
+    "allow": [
+      "mcp__zephyr-docs__search_zephyr_docs"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+pymupdf>=1.23.0
+chromadb>=0.4.22
+sentence-transformers>=2.3.1
+tqdm>=4.66.1
+markdown>=3.5.1
+docling>=2.0.0
+hf_xet>=1.2.0
+mcp>=1.0.0

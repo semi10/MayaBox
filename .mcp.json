@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zephyr-docs": {
+      "command": "C:\\Users\\fsemi\\Documents\\Projects\\MayaBox\\MayaBoxFW\\rag\\venv\\Scripts\\python.exe",
+      "args": ["C:\\Users\\fsemi\\Documents\\Projects\\MayaBox\\MayaBoxFW\\rag\\zephyr_mcp_server.py"]
+    }
+  }
+}

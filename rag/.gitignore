@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Vector Database (too large to commit)
+zephyr_vectordb/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
